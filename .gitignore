@@ -1,0 +1,33 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Java / Maven
+target/
+*.class
+*.jar
+*.war
+
+# Node / Vite
+node_modules/
+dist/
+.vite/
+*.log
+
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+application-local.yaml
+
+# Runtime data and private exports
+backend/upload/
+backend/logs/
+*.rar
+*.zip
+*.xlsx
